@@ -1,0 +1,16 @@
+KẾT QUẢ KIỂM THỬ HEARTGUARD AI
+================================
+
+- Kiểm tra biên dịch toàn bộ mã Python: ĐẠT
+- Kiểm tra cú pháp JavaScript: ĐẠT
+- Pytest: 24/24 bài kiểm thử ĐẠT
+- Chạy toàn bộ main.py: ĐẠT
+- Trang chủ và tài nguyên CSS/JS: HTTP 200
+- API kiểm tra trạng thái: HTTP 200
+- API dự đoán dữ liệu hợp lệ: HTTP 200, trả đủ 3 mô hình
+- API từ chối mã dữ liệu cũ/sai: HTTP 400
+- API thống kê dữ liệu và kết quả mô hình: HTTP 200
+- Tải CSV dữ liệu tiếng Việt: HTTP 200
+- Tệp biểu đồ Unicode: truy cập thành công
+
+Các lỗi và cách sửa chi tiết nằm trong BAO_CAO_KIEM_THU.md.

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hệ thống hỗ trợ đánh giá nguy cơ mắc bệnh tim bằng mô hình học máy.">
+  <title>HeartGuard AI — Đánh giá nguy cơ mắc bệnh tim</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#" aria-label="HeartGuard AI">
+        <span class="brand-icon">♥</span>
+        <span><strong>HeartGuard AI</strong><small>Hỗ trợ đánh giá nguy cơ tim mạch</small></span>
+      </a>
+      <div class="system-status"><span class="status-dot"></span> Hệ thống sẵn sàng</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="shell hero-grid">
+      <div>
+        <span class="eyebrow">Đề tài trí tuệ nhân tạo</span>
+        <h1>Đánh giá nguy cơ mắc bệnh tim<br><span>rõ ràng, trực quan, hoàn toàn bằng tiếng Việt</span></h1>
+        <p>Nhập các chỉ số lâm sàng, xem kết quả từ ba mô hình và tìm hiểu dữ liệu huấn luyện trong cùng một giao diện.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-open-tab="du-doan">Đánh giá ngay</button>
+          <button class="btn btn-light" data-open-tab="huong-dan">Xem hướng dẫn</button>
+        </div>
+      </div>
+      <div class="hero-summary">
+        <div><strong>{{ thống_kê.số_mẫu_sau_làm_sạch }}</strong><span>Mẫu dữ liệu</span></div>
+        <div><strong>{{ thống_kê.số_đặc_trưng }}</strong><span>Đặc trưng đầu vào</span></div>
+        <div><strong>{{ kết_quả|length }}</strong><span>Mô hình so sánh</span></div>
+        <div><strong>{{ "%.1f"|format(thống_kê.auc_tốt_nhất * 100) }}%</strong><span>AUC tốt nhất</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="shell main-area">
+    <nav class="tabs" aria-label="Điều hướng chính">
+      <button class="tab-button active" data-tab="tong-quan">Tổng quan</button>
+      <button class="tab-button" data-tab="du-doan">Đánh giá cá nhân</button>
+      <button class="tab-button" data-tab="lich-su">Lịch sử</button>
+      <button class="tab-button" data-tab="du-lieu">Dữ liệu</button>
+      <button class="tab-button" data-tab="mo-hinh">Hiệu năng mô hình</button>
+      <button class="tab-button" data-tab="bieu-do">Kho biểu đồ</button>
+      <button class="tab-button" data-tab="huong-dan">Hướng dẫn</button>
+    </nav>
+
+    <section class="tab-panel active" id="tong-quan">
+      <div class="section-heading">
+        <div><span class="section-kicker">Bảng điều khiển</span><h2>Tổng quan hệ thống</h2></div>
+        <span class="updated">Cập nhật lúc {{ thống_kê.cập_nhật_lúc }}</span>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-box"><span class="stat-icon">◎</span><div><strong>{{ thống_kê.số_mẫu_gốc }}</strong><span>Mẫu dữ liệu gốc</span></div></article>
+        <article class="stat-box"><span class="stat-icon">⌁</span><div><strong>{{ thống_kê.số_mẫu_huấn_luyện }}</strong><span>Mẫu huấn luyện</span></div></article>
+        <article class="stat-box"><span class="stat-icon">✓</span><div><strong>{{ thống_kê.số_mẫu_kiểm_tra }}</strong><span>Mẫu kiểm tra</span></div></article>
+        <article class="stat-box"><span class="stat-icon">★</span><div><strong>{{ thống_kê.mô_hình_tốt_nhất }}</strong><span>Mô hình có AUC cao nhất</span></div></article>
+      </div>
+
+      <div class="notice notice-info">
+        <strong>Điểm mới sau kiểm thử:</strong> biểu mẫu đã dùng đúng mã gốc của dữ liệu Cleveland; toàn bộ tên mô hình, chỉ số, thông báo và hướng dẫn đã được Việt hóa.
+      </div>
+
+      <div class="model-grid">
+        {% for tên, kq in kết_quả.items() %}
+        <article class="card model-card {% if tên == thống_kê.mô_hình_tốt_nhất %}best-model{% endif %}">
+          <div class="card-header-row">
+            <div><span class="model-number">0{{ loop.index }}</span><h3>{{ tên }}</h3></div>
+            {% if tên == thống_kê.mô_hình_tốt_nhất %}<span class="pill pill-best">Tốt nhất theo AUC</span>{% endif %}
+          </div>
+          <div class="metric-main"><strong>{{ "%.1f"|format(kq.accuracy * 100) }}%</strong><span>Độ chính xác tổng thể</span></div>
+          <div class="metric-list">
+            <div><span>Độ chính xác dự đoán dương</span><strong>{{ "%.1f"|format(kq.precision * 100) }}%</strong></div>
+            <div><span>Độ nhạy</span><strong>{{ "%.1f"|format(kq.recall * 100) }}%</strong></div>
+            <div><span>Điểm F1</span><strong>{{ "%.1f"|format(kq.f1 * 100) }}%</strong></div>
+            <div><span>Diện tích dưới đường cong ROC</span><strong>{{ "%.3f"|format(kq.auc) }}</strong></div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+
+      <article class="card chart-card">
+        <div class="card-title"><div><span class="section-kicker">So sánh</span><h3>Hiệu năng ba mô hình</h3></div><button class="text-button" data-open-tab="mo-hinh">Xem chi tiết →</button></div>
+        <img src="data:image/png;base64,{{ charts.comparison }}" alt="Biểu đồ so sánh hiệu năng các mô hình">
+      </article>
+    </section>
+
+    <section class="tab-panel" id="du-doan">
+      <div class="section-heading">
+        <div><span class="section-kicker">Đánh giá cá nhân</span><h2>Nhập thông tin cần phân tích</h2></div>
+        <span class="privacy-note">Dữ liệu chỉ được xử lý trong phiên chạy hiện tại</span>
+      </div>
+
+      <div class="prediction-layout">
+        <article class="card form-card">
+          <div class="preset-row">
+            <span>Điền nhanh:</span>
+            <button type="button" class="chip" data-profile="thap">Mẫu nguy cơ thấp</button>
+            <button type="button" class="chip" data-profile="cao">Mẫu cần lưu ý</button>
+          </div>
+
+          <form id="predictForm" novalidate>
+            <div class="form-section-title"><span>1</span>Thông tin cơ bản</div>
+            <div class="form-grid">
+              <label class="field"><span>Tuổi <b>*</b></span><input type="number" name="tuổi" value="52" min="18" max="100" required><small>Từ 18 đến 100 tuổi</small></label>
+              <label class="field"><span>Giới tính <b>*</b></span><select name="giới_tính" required><option value="0">Nữ</option><option value="1" selected>Nam</option></select><small>Mã hóa theo dữ liệu gốc</small></label>
+              <label class="field field-wide"><span>Loại đau ngực <b>*</b></span><select name="loại_đau_ngực" required><option value="1">Đau thắt ngực điển hình</option><option value="2" selected>Đau thắt ngực không điển hình</option><option value="3">Đau ngực không do tim</option><option value="4">Không có triệu chứng đau ngực</option></select><small>Mã đúng của bộ dữ liệu: 1 đến 4</small></label>
+            </div>
+
+            <div class="form-section-title"><span>2</span>Chỉ số đo và xét nghiệm</div>
+            <div class="form-grid">
+              <label class="field"><span>Huyết áp tâm thu <b>*</b></span><div class="input-unit"><input type="number" name="huyết_áp_tâm_thu" value="130" min="80" max="240" required><em>mmHg</em></div><small>Giá trị từ 80 đến 240</small></label>
+              <label class="field"><span>Cholesterol toàn phần <b>*</b></span><div class="input-unit"><input type="number" name="cholesterol" value="250" min="100" max="700" required><em>mg/dL</em></div><small>Giá trị từ 100 đến 700</small></label>
+              <label class="field"><span>Đường huyết lúc đói <b>*</b></span><select name="đường_huyết_lúc_đói" required><option value="0" selected>Không vượt 120 mg/dL</option><option value="1">Trên 120 mg/dL</option></select></label>
+              <label class="field"><span>Điện tâm đồ lúc nghỉ <b>*</b></span><select name="điện_tâm_đồ_nghỉ" required><option value="0">Bình thường</option><option value="1">Có bất thường sóng ST–T</option><option value="2" selected>Có dấu hiệu phì đại thất trái</option></select></label>
+              <label class="field"><span>Nhịp tim tối đa đạt được <b>*</b></span><div class="input-unit"><input type="number" name="nhịp_tim_tối_đa" value="150" min="50" max="230" required><em>lần/phút</em></div></label>
+              <label class="field"><span>Đau thắt ngực khi gắng sức <b>*</b></span><select name="đau_thắt_ngực_khi_gắng_sức" required><option value="0" selected>Không</option><option value="1">Có</option></select></label>
+            </div>
+
+            <div class="form-section-title"><span>3</span>Thông số chuyên sâu</div>
+            <div class="form-grid">
+              <label class="field"><span>Mức chênh xuống đoạn ST <b>*</b></span><input type="number" name="oldpeak" value="1.0" min="0" max="7" step="0.1" required><small>Trước đây hiển thị khó hiểu là “Oldpeak”</small></label>
+              <label class="field"><span>Độ dốc đoạn ST <b>*</b></span><select name="độ_dốc_st" required><option value="1">Dốc lên</option><option value="2" selected>Bằng phẳng</option><option value="3">Dốc xuống</option></select><small>Mã đúng: 1, 2, 3</small></label>
+              <label class="field"><span>Số mạch máu chính <b>*</b></span><select name="số_mạch_máu_chính" required><option value="0" selected>0 mạch</option><option value="1">1 mạch</option><option value="2">2 mạch</option><option value="3">3 mạch</option></select></label>
+              <label class="field"><span>Nghiệm pháp Thallium <b>*</b></span><select name="thalassemia" required><option value="3" selected>Bình thường</option><option value="6">Khuyết tật cố định</option><option value="7">Khuyết tật có thể hồi phục</option></select><small>Đã sửa tên sai “Thalassemia”; mã đúng là 3, 6, 7</small></label>
+              <label class="field"><span>Tiền sử hút thuốc <b>*</b></span><select name="hút_thuốc" required><option value="0" selected>Không</option><option value="1">Có</option></select><small>Đặc trưng bổ sung mô phỏng trong tập huấn luyện</small></label>
+            </div>
+
+            <div id="formError" class="form-error" role="alert"></div>
+            <div class="form-actions">
+              <button type="button" class="btn btn-light" id="resetForm">Đặt lại</button>
+              <button type="submit" class="btn btn-primary" id="submitPrediction"><span>Phân tích nguy cơ</span><i>→</i></button>
+            </div>
+          </form>
+        </article>
+
+        <aside class="result-column">
+          <article class="card result-card" id="predictResult">
+            <div class="empty-state"><div class="empty-heart">♥</div><h3>Chưa có kết quả</h3><p>Hoàn thành biểu mẫu và nhấn “Phân tích nguy cơ”.</p></div>
+          </article>
+          <div class="notice notice-warning"><strong>Lưu ý y tế:</strong> Kết quả chỉ phục vụ học tập và tham khảo, không phải chẩn đoán hay chỉ định điều trị.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="lich-su">
+      <div class="section-heading">
+        <div><span class="section-kicker">Theo dõi tại trình duyệt</span><h2>Lịch sử các lần đánh giá</h2></div>
+        <div class="heading-actions"><button class="btn btn-light btn-small" id="exportHistory">Xuất CSV</button><button class="btn btn-danger-soft btn-small" id="clearHistory">Xóa lịch sử</button></div>
+      </div>
+      <div class="notice notice-info">Lịch sử được lưu cục bộ trên trình duyệt của bạn, không ghi vào cơ sở dữ liệu máy chủ.</div>
+      <article class="card table-card">
+        <div class="table-scroll"><table><thead><tr><th>Thời gian</th><th>Tuổi</th><th>Giới tính</th><th>Huyết áp</th><th>Cholesterol</th><th>Xác suất</th><th>Mức nguy cơ</th></tr></thead><tbody id="historyBody"></tbody></table></div>
+        <div class="empty-table" id="historyEmpty">Chưa có lần đánh giá nào được lưu.</div>
+      </article>
+    </section>
+
+    <section class="tab-panel" id="du-lieu">
+      <div class="section-heading"><div><span class="section-kicker">Dữ liệu Cleveland</span><h2>Thông tin tập dữ liệu</h2></div><a class="btn btn-light btn-small download-link" href="{{ url_for('tải_dữ_liệu_tiếng_việt') }}">Tải dữ liệu tiếng Việt</a></div>
+      <div class="stats-grid data-stats">
+        <article class="stat-box"><span class="stat-icon">Σ</span><div><strong>{{ thống_kê.số_mẫu_gốc }}</strong><span>Dòng dữ liệu</span></div></article>
+        <article class="stat-box"><span class="stat-icon">?</span><div><strong>{{ thống_kê.số_giá_trị_thiếu }}</strong><span>Giá trị thiếu đã xử lý</span></div></article>
+        <article class="stat-box"><span class="stat-icon">0</span><div><strong>{{ thống_kê.không_bệnh }}</strong><span>Không ghi nhận bệnh</span></div></article>
+        <article class="stat-box"><span class="stat-icon">1</span><div><strong>{{ thống_kê.có_bệnh }}</strong><span>Có bệnh tim</span></div></article>
+      </div>
+
+      <div class="two-column">
+        <article class="card">
+          <div class="card-title"><h3>Quy trình xử lý dữ liệu</h3></div>
+          <ol class="pipeline-list">
+            <li><span>01</span><div><strong>Đọc dữ liệu</strong><small>{{ thống_kê.số_mẫu_gốc }} dòng, 13 đặc trưng gốc và 1 nhãn.</small></div></li>
+            <li><span>02</span><div><strong>Làm sạch</strong><small>Điền trung vị cho {{ thống_kê.số_giá_trị_thiếu }} giá trị thiếu và giới hạn ngoại lai.</small></div></li>
+            <li><span>03</span><div><strong>Chia tập dữ liệu</strong><small>{{ thống_kê.số_mẫu_huấn_luyện }} mẫu huấn luyện, {{ thống_kê.số_mẫu_kiểm_tra }} mẫu kiểm tra.</small></div></li>
+            <li><span>04</span><div><strong>Cân bằng lớp</strong><small>SMOTE tạo thành {{ thống_kê.số_mẫu_sau_smote }} mẫu huấn luyện cân bằng.</small></div></li>
+            <li><span>05</span><div><strong>Huấn luyện và đánh giá</strong><small>So sánh ba mô hình trên cùng tập kiểm tra.</small></div></li>
+          </ol>
+        </article>
+        <article class="card dataset-note">
+          <div class="card-title"><h3>Điểm cần hiểu đúng</h3></div>
+          <p><strong>Đặc trưng hút thuốc không có trong dữ liệu gốc.</strong> Dự án đang sinh đặc trưng này bằng mô phỏng có hạt giống cố định để phục vụ minh họa. Vì vậy không nên trình bày đây là dữ liệu bệnh án thật.</p>
+          <p><strong>Trường “thal” là kết quả nghiệm pháp Thallium,</strong> không phải bệnh Thalassemia. Giao diện cũ đã đặt sai tên và dùng sai mã.</p>
+          <p><strong>Kết quả mô hình chỉ phản ánh tập dữ liệu nhỏ 303 mẫu</strong> và không đủ để dùng trong thực hành y tế.</p>
+        </article>
+      </div>
+
+      <article class="card table-card">
+        <div class="card-title"><div><h3>12 dòng dữ liệu mẫu đã Việt hóa</h3><p>Dữ liệu gốc vẫn được giữ nguyên trong tệp CSV; bảng dưới chỉ đổi cách hiển thị.</p></div><input class="table-search" id="dataSearch" type="search" placeholder="Tìm trong bảng..."></div>
+        <div class="table-scroll"><table id="sampleDataTable"><thead><tr>{% for cột in mẫu_dữ_liệu[0].keys() %}<th>{{ cột }}</th>{% endfor %}</tr></thead><tbody>{% for hàng in mẫu_dữ_liệu %}<tr>{% for giá_trị in hàng.values() %}<td>{{ giá_trị }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+      </article>
+    </section>
+
+    <section class="tab-panel" id="mo-hinh">
+      <div class="section-heading"><div><span class="section-kicker">Kiểm thử mô hình</span><h2>Hiệu năng và sai số</h2></div><span class="updated">Ngưỡng phân loại: {{ ngưỡng }}</span></div>
+      <article class="card chart-card"><div class="card-title"><div><h3>So sánh các chỉ số</h3><p>Tất cả mô hình được đánh giá trên cùng tập kiểm tra.</p></div></div><img src="data:image/png;base64,{{ charts.comparison }}" alt="So sánh chỉ số mô hình"></article>
+      <div class="two-column">
+        <article class="card chart-card"><div class="card-title"><h3>Đường cong ROC</h3></div><img src="data:image/png;base64,{{ charts.roc }}" alt="Đường cong ROC"></article>
+        <article class="card chart-card"><div class="card-title"><h3>Độ chính xác – độ nhạy</h3></div><img src="data:image/png;base64,{{ charts.pr }}" alt="Đường cong độ chính xác và độ nhạy"></article>
+      </div>
+      <div class="confusion-grid">
+        {% for tên in kết_quả.keys() %}<article class="card chart-card"><div class="card-title"><h3>Ma trận nhầm lẫn</h3><span class="pill">{{ tên }}</span></div><img src="data:image/png;base64,{{ charts.confusion[tên] }}" alt="Ma trận nhầm lẫn của {{ tên }}"></article>{% endfor %}
+      </div>
+      <article class="card glossary-card">
+        <div class="card-title"><h3>Giải thích các chỉ số bằng tiếng Việt</h3></div>
+        <div class="glossary-grid">
+          <div><strong>Độ chính xác tổng thể</strong><p>Tỷ lệ tất cả dự đoán đúng trên tập kiểm tra.</p></div>
+          <div><strong>Độ chính xác dự đoán dương</strong><p>Trong số người được dự đoán có bệnh, tỷ lệ thực sự có bệnh.</p></div>
+          <div><strong>Độ nhạy</strong><p>Trong số người thực sự có bệnh, tỷ lệ được mô hình phát hiện đúng.</p></div>
+          <div><strong>Điểm F1</strong><p>Giá trị cân bằng giữa độ chính xác dự đoán dương và độ nhạy.</p></div>
+          <div><strong>Diện tích dưới đường cong ROC</strong><p>Khả năng phân biệt hai nhóm trên nhiều ngưỡng khác nhau.</p></div>
+          <div><strong>Ma trận nhầm lẫn</strong><p>Cho biết số dự đoán đúng, báo động giả và bỏ sót.</p></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="tab-panel" id="bieu-do">
+      <div class="section-heading"><div><span class="section-kicker">Tài liệu trực quan</span><h2>Kho biểu đồ của dự án</h2></div><span class="updated">Nhấn vào hình để phóng to</span></div>
+      {% if biểu_đồ %}
+      <div class="gallery-grid">
+        {% for mục in biểu_đồ %}<article class="card gallery-card"><div class="gallery-image"><img class="zoomable" src="{{ url_for('figures', filename=mục.tệp) }}" alt="{{ mục.tiêu_đề }}"></div><div class="gallery-caption"><h3>{{ mục.tiêu_đề }}</h3><span>{{ mục.tệp }}</span></div></article>{% endfor %}
+      </div>
+      {% else %}<div class="notice notice-warning">Không tìm thấy tệp biểu đồ trong thư mục báo cáo.</div>{% endif %}
+    </section>
+
+    <section class="tab-panel" id="huong-dan">
+      <div class="section-heading"><div><span class="section-kicker">Trợ giúp sử dụng</span><h2>Hướng dẫn và cấu hình</h2></div></div>
+      <div class="two-column guide-layout">
+        <article class="card">
+          <div class="card-title"><h3>Cách sử dụng</h3></div>
+          <ol class="guide-steps"><li><span>1</span><p>Mở mục <strong>Đánh giá cá nhân</strong> và nhập đầy đủ các trường bắt buộc.</p></li><li><span>2</span><p>Nhấn <strong>Phân tích nguy cơ</strong>. Hệ thống kiểm tra khoảng giá trị trước khi dự đoán.</p></li><li><span>3</span><p>Xem xác suất từ từng mô hình, mức nguy cơ, yếu tố cần lưu ý và khuyến nghị.</p></li><li><span>4</span><p>Kết quả được lưu cục bộ trong mục <strong>Lịch sử</strong> và có thể xuất CSV.</p></li></ol>
+        </article>
+        <article class="card">
+          <div class="card-title"><h3>Cấu hình mạng nơ-ron</h3></div>
+          <div class="config-list">
+            <div><span>Các lớp ẩn</span><strong>{{ cấu_hình_ann['lớp_ẩn']|join(' → ') }} nơ-ron</strong></div>
+            <div><span>Hàm kích hoạt</span><strong>ReLU — tuyến tính chỉnh lưu</strong></div>
+            <div><span>Cỡ lô dữ liệu</span><strong>{{ cấu_hình_ann['batch_size'] }} mẫu</strong></div>
+            <div><span>Số vòng lặp tối đa</span><strong>{{ cấu_hình_ann['epochs'] }}</strong></div>
+            <div><span>Tỷ lệ kiểm định nội bộ</span><strong>{{ "%.0f"|format(cấu_hình_ann['tỷ_lệ_kiểm_định'] * 100) }}%</strong></div>
+            <div><span>Dừng sớm sau</span><strong>{{ cấu_hình_ann['dừng_sớm'] }} vòng không cải thiện</strong></div>
+            <div><span>Tốc độ học ban đầu</span><strong>{{ cấu_hình_ann['học_tập'] }}</strong></div>
+            <div><span>Hệ số phạt L2</span><strong>{{ cấu_hình_ann['reg_l2'] }}</strong></div>
+          </div>
+        </article>
+      </div>
+      <article class="card faq-card">
+        <div class="card-title"><h3>Các lỗi đã được sửa trong lần kiểm thử này</h3></div>
+        <details open><summary>Sai mã loại đau ngực</summary><p>Giao diện cũ gửi 0–3 trong khi dữ liệu huấn luyện dùng 1–4. Đã sửa toàn bộ lựa chọn và kiểm tra phía máy chủ.</p></details>
+        <details><summary>Sai mã độ dốc đoạn ST</summary><p>Giao diện cũ gửi 0–2 trong khi dữ liệu dùng 1–3. Đã đồng bộ lại.</p></details>
+        <details><summary>Sai tên và mã trường “thal”</summary><p>Đã đổi từ “Thalassemia” sang “Nghiệm pháp Thallium”, đồng thời sửa mã 1–3 thành 3, 6, 7.</p></details>
+        <details><summary>Giao diện phụ thuộc Internet</summary><p>Đã loại bỏ thư viện giao diện tải từ mạng. CSS và JavaScript hiện nằm trong dự án nên vẫn hiển thị đầy đủ khi chạy ngoại tuyến.</p></details>
+        <details><summary>API nhận dữ liệu bất hợp lệ nhưng vẫn trả thành công</summary><p>Đã thêm kiểm tra bắt buộc, khoảng giá trị, danh sách mã hợp lệ và mã lỗi HTTP phù hợp.</p></details>
+        <details><summary>Chạy bằng “flask run” bị thiếu mô hình</summary><p>Đã thêm cơ chế tự khởi tạo pipeline ở lần truy cập đầu tiên, không còn phụ thuộc riêng vào lệnh “python app.py”.</p></details>
+      </article>
+    </section>
+  </main>
+
+  <footer><div class="shell footer-grid"><div><strong>HeartGuard AI</strong><p>Đồ án mạng nơ-ron nhân tạo hỗ trợ đánh giá nguy cơ bệnh tim.</p></div><div><span>Chỉ dùng cho học tập và nghiên cứu.</span><span>Không thay thế chẩn đoán y khoa.</span></div></div></footer>
+
+  <div class="image-modal" id="imageModal" aria-hidden="true"><button class="modal-close" aria-label="Đóng">×</button><img id="modalImage" alt="Hình phóng to"><p id="modalCaption"></p></div>
+  <script>window.HEARTGUARD_CONFIG = { predictionUrl: "{{ url_for('api_predict') }}" };</script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

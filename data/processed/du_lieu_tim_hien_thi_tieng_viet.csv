@@ -1,0 +1,304 @@
+﻿Tuổi,Giới tính,Loại đau ngực,Huyết áp tâm thu (mmHg),Cholesterol (mg/dL),Đường huyết lúc đói trên 120 mg/dL,Điện tâm đồ lúc nghỉ,Nhịp tim tối đa,Đau thắt ngực khi gắng sức,Mức chênh xuống đoạn ST,Độ dốc đoạn ST,Số mạch máu chính,Nghiệm pháp Thallium,Kết quả,Tiền sử hút thuốc
+63,Nam,Điển hình,145,233,Có,Phì đại thất trái,150.0,Không,2.3,Dốc xuống,0.0,Khuyết tật cố định,Không ghi nhận bệnh,Không
+67,Nam,Không triệu chứng,160,286,Không,Phì đại thất trái,108.0,Có,1.5,Bằng phẳng,3.0,Bình thường,Có bệnh tim,Không
+67,Nam,Không triệu chứng,120,229,Không,Phì đại thất trái,129.0,Có,2.6,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+37,Nam,Không do tim,130,250,Không,Bình thường,187.0,Không,3.5,Dốc xuống,0.0,Bình thường,Không ghi nhận bệnh,Không
+41,Nữ,Không điển hình,130,204,Không,Phì đại thất trái,172.0,Không,1.4,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+56,Nam,Không điển hình,120,236,Không,Bình thường,178.0,Không,0.8,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+62,Nữ,Không triệu chứng,140,268,Không,Phì đại thất trái,160.0,Không,3.6,Dốc xuống,2.0,Bình thường,Có bệnh tim,Có
+57,Nữ,Không triệu chứng,120,354,Không,Bình thường,163.0,Có,0.6,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+63,Nam,Không triệu chứng,130,254,Không,Phì đại thất trái,147.0,Không,1.4,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+53,Nam,Không triệu chứng,140,203,Có,Phì đại thất trái,155.0,Có,3.1,Dốc xuống,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+57,Nam,Không triệu chứng,140,192,Không,Bình thường,148.0,Không,0.4,Bằng phẳng,0.0,Khuyết tật cố định,Không ghi nhận bệnh,Có
+56,Nữ,Không điển hình,140,294,Không,Phì đại thất trái,153.0,Không,1.3,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+56,Nam,Không do tim,130,256,Có,Phì đại thất trái,142.0,Có,0.6,Bằng phẳng,1.0,Khuyết tật cố định,Có bệnh tim,Không
+44,Nam,Không điển hình,120,263,Không,Bình thường,173.0,Không,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Có
+52,Nam,Không do tim,170,199,Có,Bình thường,162.0,Không,0.5,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Có
+57,Nam,Không do tim,150,168,Không,Bình thường,174.0,Không,1.6,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+48,Nam,Không điển hình,110,229,Không,Bình thường,168.0,Không,1.0,Dốc xuống,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+54,Nam,Không triệu chứng,140,239,Không,Bình thường,160.0,Không,1.2,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+48,Nữ,Không do tim,130,275,Không,Bình thường,139.0,Không,0.2,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+49,Nam,Không điển hình,130,266,Không,Bình thường,171.0,Không,0.6,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+64,Nam,Điển hình,110,211,Không,Phì đại thất trái,144.0,Có,1.8,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+58,Nữ,Điển hình,150,283,Có,Phì đại thất trái,162.0,Không,1.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+58,Nam,Không điển hình,120,284,Không,Phì đại thất trái,160.0,Không,1.8,Bằng phẳng,0.0,Bình thường,Có bệnh tim,Có
+58,Nam,Không do tim,132,224,Không,Phì đại thất trái,173.0,Không,3.2,Dốc lên,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+60,Nam,Không triệu chứng,130,206,Không,Phì đại thất trái,132.0,Có,2.4,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+50,Nữ,Không do tim,120,219,Không,Bình thường,158.0,Không,1.6,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+58,Nữ,Không do tim,120,340,Không,Bình thường,172.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+66,Nữ,Điển hình,150,226,Không,Bình thường,114.0,Không,2.6,Dốc xuống,0.0,Bình thường,Không ghi nhận bệnh,Không
+43,Nam,Không triệu chứng,150,247,Không,Bình thường,171.0,Không,1.5,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+40,Nam,Không triệu chứng,110,167,Không,Phì đại thất trái,114.0,Có,2.0,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+69,Nữ,Điển hình,140,239,Không,Bình thường,151.0,Không,1.8,Dốc lên,2.0,Bình thường,Không ghi nhận bệnh,Không
+60,Nam,Không triệu chứng,117,230,Có,Bình thường,160.0,Có,1.4,Dốc lên,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+64,Nam,Không do tim,140,335,Không,Bình thường,158.0,Không,0.0,Dốc lên,0.0,Bình thường,Có bệnh tim,Có
+59,Nam,Không triệu chứng,135,234,Không,Bình thường,161.0,Không,0.5,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+44,Nam,Không do tim,130,233,Không,Bình thường,179.0,Có,0.4,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+42,Nam,Không triệu chứng,140,226,Không,Bình thường,178.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+43,Nam,Không triệu chứng,120,177,Không,Phì đại thất trái,120.0,Có,2.5,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+57,Nam,Không triệu chứng,150,276,Không,Phì đại thất trái,112.0,Có,0.6,Bằng phẳng,1.0,Khuyết tật cố định,Có bệnh tim,Có
+55,Nam,Không triệu chứng,132,353,Không,Bình thường,132.0,Có,1.2,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+61,Nam,Không do tim,150,243,Có,Bình thường,137.0,Có,1.0,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+65,Nữ,Không triệu chứng,150,225,Không,Phì đại thất trái,114.0,Không,1.0,Bằng phẳng,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+40,Nam,Điển hình,140,199,Không,Bình thường,178.0,Có,1.4,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+71,Nữ,Không điển hình,160,302,Không,Bình thường,162.0,Không,0.4,Dốc lên,2.0,Bình thường,Không ghi nhận bệnh,Có
+59,Nam,Không do tim,150,212,Có,Bình thường,157.0,Không,1.6,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+61,Nữ,Không triệu chứng,130,330,Không,Phì đại thất trái,169.0,Không,0.0,Dốc lên,0.0,Bình thường,Có bệnh tim,Không
+58,Nam,Không do tim,112,230,Không,Phì đại thất trái,165.0,Không,2.5,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+51,Nam,Không do tim,110,175,Không,Bình thường,123.0,Không,0.6,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+50,Nam,Không triệu chứng,150,243,Không,Phì đại thất trái,128.0,Không,2.6,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+65,Nữ,Không do tim,140,371,Có,Phì đại thất trái,157.0,Không,0.8,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+53,Nam,Không do tim,130,197,Có,Phì đại thất trái,152.0,Không,1.2,Dốc xuống,0.0,Bình thường,Không ghi nhận bệnh,Có
+41,Nữ,Không điển hình,105,198,Không,Bình thường,168.0,Không,0.0,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+65,Nam,Không triệu chứng,120,177,Không,Bình thường,140.0,Không,0.4,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+44,Nam,Không triệu chứng,112,290,Không,Phì đại thất trái,153.0,Không,0.0,Dốc lên,1.0,Bình thường,Có bệnh tim,Không
+44,Nam,Không điển hình,130,219,Không,Phì đại thất trái,188.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+60,Nam,Không triệu chứng,130,253,Không,Bình thường,144.0,Có,1.4,Dốc lên,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+54,Nam,Không triệu chứng,124,266,Không,Phì đại thất trái,109.0,Có,2.2,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+50,Nam,Không do tim,140,233,Không,Bình thường,163.0,Không,0.6,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+41,Nam,Không triệu chứng,110,172,Không,Phì đại thất trái,158.0,Không,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+54,Nam,Không do tim,125,273,Không,Phì đại thất trái,152.0,Không,0.5,Dốc xuống,1.0,Bình thường,Không ghi nhận bệnh,Có
+51,Nam,Điển hình,125,213,Không,Phì đại thất trái,125.0,Có,1.4,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Có
+51,Nữ,Không triệu chứng,130,305,Không,Bình thường,142.0,Có,1.2,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+46,Nữ,Không do tim,142,177,Không,Phì đại thất trái,160.0,Có,1.4,Dốc xuống,0.0,Bình thường,Không ghi nhận bệnh,Không
+58,Nam,Không triệu chứng,128,216,Không,Phì đại thất trái,131.0,Có,2.2,Bằng phẳng,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+54,Nữ,Không do tim,135,304,Có,Bình thường,170.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+54,Nam,Không triệu chứng,120,188,Không,Bình thường,113.0,Không,1.4,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+60,Nam,Không triệu chứng,145,282,Không,Phì đại thất trái,142.0,Có,2.8,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+60,Nam,Không do tim,140,185,Không,Phì đại thất trái,155.0,Không,3.0,Bằng phẳng,0.0,Bình thường,Có bệnh tim,Có
+54,Nam,Không do tim,150,232,Không,Phì đại thất trái,165.0,Không,1.6,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+59,Nam,Không triệu chứng,170,326,Không,Phì đại thất trái,140.0,Có,3.4,Dốc xuống,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+46,Nam,Không do tim,150,231,Không,Bình thường,147.0,Không,3.6,Bằng phẳng,0.0,Bình thường,Có bệnh tim,Không
+65,Nữ,Không do tim,155,269,Không,Bình thường,148.0,Không,0.8,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+67,Nam,Không triệu chứng,125,254,Có,Bình thường,163.0,Không,0.2,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+62,Nam,Không triệu chứng,120,267,Không,Bình thường,99.0,Có,1.8,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+65,Nam,Không triệu chứng,110,248,Không,Phì đại thất trái,158.0,Không,0.6,Dốc lên,2.0,Khuyết tật cố định,Có bệnh tim,Không
+44,Nam,Không triệu chứng,110,197,Không,Phì đại thất trái,177.0,Không,0.0,Dốc lên,1.0,Bình thường,Có bệnh tim,Không
+65,Nữ,Không do tim,160,360,Không,Phì đại thất trái,151.0,Không,0.8,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+60,Nam,Không triệu chứng,125,258,Không,Phì đại thất trái,141.0,Có,2.8,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+51,Nữ,Không do tim,140,308,Không,Phì đại thất trái,142.0,Không,1.5,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Có
+48,Nam,Không điển hình,130,245,Không,Phì đại thất trái,180.0,Không,0.2,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+58,Nam,Không triệu chứng,150,270,Không,Phì đại thất trái,111.0,Có,0.8,Dốc lên,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+45,Nam,Không triệu chứng,104,208,Không,Phì đại thất trái,148.0,Có,3.0,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+53,Nữ,Không triệu chứng,130,264,Không,Phì đại thất trái,143.0,Không,0.4,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+39,Nam,Không do tim,140,321,Không,Phì đại thất trái,182.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+68,Nam,Không do tim,170,274,Có,Phì đại thất trái,150.0,Có,1.6,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+52,Nam,Không điển hình,120,325,Không,Bình thường,172.0,Không,0.2,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+44,Nam,Không do tim,140,235,Không,Phì đại thất trái,180.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+47,Nam,Không do tim,138,257,Không,Phì đại thất trái,156.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+53,Nữ,Không do tim,128,216,Không,Phì đại thất trái,115.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+53,Nữ,Không triệu chứng,138,234,Không,Phì đại thất trái,160.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+51,Nữ,Không do tim,130,256,Không,Phì đại thất trái,149.0,Không,0.5,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+66,Nam,Không triệu chứng,120,302,Không,Phì đại thất trái,151.0,Không,0.4,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Có
+62,Nữ,Không triệu chứng,160,164,Không,Phì đại thất trái,145.0,Không,4.0,Dốc xuống,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+62,Nam,Không do tim,130,231,Không,Bình thường,146.0,Không,1.8,Bằng phẳng,3.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+44,Nữ,Không do tim,108,141,Không,Bình thường,175.0,Không,0.6,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+63,Nữ,Không do tim,135,252,Không,Phì đại thất trái,172.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+52,Nam,Không triệu chứng,128,255,Không,Bình thường,161.0,Có,0.0,Dốc lên,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+59,Nam,Không triệu chứng,110,239,Không,Phì đại thất trái,142.0,Có,1.2,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+60,Nữ,Không triệu chứng,150,258,Không,Phì đại thất trái,157.0,Không,2.6,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+52,Nam,Không điển hình,134,201,Không,Bình thường,158.0,Không,0.8,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Có
+48,Nam,Không triệu chứng,122,222,Không,Phì đại thất trái,186.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+45,Nam,Không triệu chứng,115,260,Không,Phì đại thất trái,185.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+34,Nam,Điển hình,118,182,Không,Phì đại thất trái,174.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+57,Nữ,Không triệu chứng,128,303,Không,Phì đại thất trái,159.0,Không,0.0,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+71,Nữ,Không do tim,110,265,Có,Phì đại thất trái,130.0,Không,0.0,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+49,Nam,Không do tim,120,188,Không,Bình thường,139.0,Không,2.0,Bằng phẳng,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+54,Nam,Không điển hình,108,309,Không,Bình thường,156.0,Không,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Có
+59,Nam,Không triệu chứng,140,177,Không,Bình thường,162.0,Có,0.0,Dốc lên,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+57,Nam,Không do tim,128,229,Không,Phì đại thất trái,150.0,Không,0.4,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+61,Nam,Không triệu chứng,120,260,Không,Bình thường,140.0,Có,3.6,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+39,Nam,Không triệu chứng,118,219,Không,Bình thường,140.0,Không,1.2,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+61,Nữ,Không triệu chứng,145,307,Không,Phì đại thất trái,146.0,Có,1.0,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+56,Nam,Không triệu chứng,125,249,Có,Phì đại thất trái,144.0,Có,1.2,Bằng phẳng,1.0,Bình thường,Có bệnh tim,Có
+52,Nam,Điển hình,118,186,Không,Phì đại thất trái,190.0,Không,0.0,Bằng phẳng,0.0,Khuyết tật cố định,Không ghi nhận bệnh,Không
+43,Nữ,Không triệu chứng,132,341,Có,Phì đại thất trái,136.0,Có,3.0,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+62,Nữ,Không do tim,130,263,Không,Bình thường,97.0,Không,1.2,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+41,Nam,Không điển hình,135,203,Không,Bình thường,132.0,Không,0.0,Bằng phẳng,0.0,Khuyết tật cố định,Không ghi nhận bệnh,Không
+58,Nam,Không do tim,140,211,Có,Phì đại thất trái,165.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+35,Nữ,Không triệu chứng,138,183,Không,Bình thường,182.0,Không,1.4,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+63,Nam,Không triệu chứng,130,330,Có,Phì đại thất trái,132.0,Có,1.8,Dốc lên,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+65,Nam,Không triệu chứng,135,254,Không,Phì đại thất trái,127.0,Không,2.8,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+48,Nam,Không triệu chứng,130,256,Có,Phì đại thất trái,150.0,Có,0.0,Dốc lên,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+63,Nữ,Không triệu chứng,150,371,Không,Phì đại thất trái,154.0,Không,4.0,Bằng phẳng,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+51,Nam,Không do tim,100,222,Không,Bình thường,143.0,Có,1.2,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Có
+55,Nam,Không triệu chứng,140,217,Không,Bình thường,111.0,Có,4.0,Dốc xuống,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+65,Nam,Điển hình,138,282,Có,Phì đại thất trái,174.0,Không,1.4,Bằng phẳng,1.0,Bình thường,Có bệnh tim,Có
+45,Nữ,Không điển hình,130,234,Không,Phì đại thất trái,175.0,Không,0.6,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+56,Nữ,Không triệu chứng,170,288,Có,Phì đại thất trái,133.0,Có,4.0,Dốc xuống,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+54,Nam,Không triệu chứng,110,239,Không,Bình thường,126.0,Có,2.8,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+44,Nam,Không điển hình,120,220,Không,Bình thường,170.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+62,Nữ,Không triệu chứng,124,209,Không,Bình thường,163.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+54,Nam,Không do tim,120,258,Không,Phì đại thất trái,147.0,Không,0.4,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+51,Nam,Không do tim,94,227,Không,Bình thường,154.0,Có,0.0,Dốc lên,1.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Có
+29,Nam,Không điển hình,130,204,Không,Phì đại thất trái,202.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+51,Nam,Không triệu chứng,140,261,Không,Phì đại thất trái,186.0,Có,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+43,Nữ,Không do tim,122,213,Không,Bình thường,165.0,Không,0.2,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+55,Nữ,Không điển hình,135,250,Không,Phì đại thất trái,161.0,Không,1.4,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+70,Nam,Không triệu chứng,145,174,Không,Bình thường,125.0,Có,2.6,Dốc xuống,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+62,Nam,Không điển hình,120,281,Không,Phì đại thất trái,103.0,Không,1.4,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+35,Nam,Không triệu chứng,120,198,Không,Bình thường,130.0,Có,1.6,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+51,Nam,Không do tim,125,245,Có,Phì đại thất trái,166.0,Không,2.4,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+59,Nam,Không điển hình,140,221,Không,Bình thường,164.0,Có,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+59,Nam,Điển hình,170,288,Không,Phì đại thất trái,159.0,Không,0.2,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+52,Nam,Không điển hình,128,205,Có,Bình thường,184.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+64,Nam,Không do tim,125,309,Không,Bình thường,131.0,Có,1.8,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+58,Nam,Không do tim,105,240,Không,Phì đại thất trái,154.0,Có,0.6,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Có
+47,Nam,Không do tim,108,243,Không,Bình thường,152.0,Không,0.0,Dốc lên,0.0,Bình thường,Có bệnh tim,Có
+57,Nam,Không triệu chứng,165,289,Có,Phì đại thất trái,124.0,Không,1.0,Bằng phẳng,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+41,Nam,Không do tim,112,250,Không,Bình thường,179.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+45,Nam,Không điển hình,128,308,Không,Phì đại thất trái,170.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+60,Nữ,Không do tim,102,318,Không,Bình thường,160.0,Không,0.0,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+52,Nam,Điển hình,152,298,Có,Bình thường,178.0,Không,1.2,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+42,Nữ,Không triệu chứng,102,265,Không,Phì đại thất trái,122.0,Không,0.6,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+67,Nữ,Không do tim,115,371,Không,Phì đại thất trái,160.0,Không,1.6,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+55,Nam,Không triệu chứng,160,289,Không,Phì đại thất trái,145.0,Có,0.8,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+64,Nam,Không triệu chứng,120,246,Không,Phì đại thất trái,96.0,Có,2.2,Dốc xuống,1.0,Bình thường,Có bệnh tim,Không
+70,Nam,Không triệu chứng,130,322,Không,Phì đại thất trái,109.0,Không,2.4,Bằng phẳng,3.0,Bình thường,Có bệnh tim,Có
+51,Nam,Không triệu chứng,140,299,Không,Bình thường,173.0,Có,1.6,Dốc lên,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+58,Nam,Không triệu chứng,125,300,Không,Phì đại thất trái,171.0,Không,0.0,Dốc lên,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+60,Nam,Không triệu chứng,140,293,Không,Phì đại thất trái,170.0,Không,1.2,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+68,Nam,Không do tim,118,277,Không,Bình thường,151.0,Không,1.0,Dốc lên,1.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+46,Nam,Không điển hình,101,197,Có,Bình thường,156.0,Không,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+77,Nam,Không triệu chứng,125,304,Không,Phì đại thất trái,162.0,Có,0.0,Dốc lên,3.0,Bình thường,Có bệnh tim,Không
+54,Nữ,Không do tim,110,214,Không,Bình thường,158.0,Không,1.6,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+58,Nữ,Không triệu chứng,100,248,Không,Phì đại thất trái,122.0,Không,1.0,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+48,Nam,Không do tim,124,255,Có,Bình thường,175.0,Không,0.0,Dốc lên,2.0,Bình thường,Không ghi nhận bệnh,Có
+57,Nam,Không triệu chứng,132,207,Không,Bình thường,168.0,Có,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+52,Nam,Không do tim,138,223,Không,Bình thường,169.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+54,Nữ,Không điển hình,132,288,Có,Phì đại thất trái,159.0,Có,0.0,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+35,Nam,Không triệu chứng,126,282,Không,Phì đại thất trái,156.0,Có,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+45,Nữ,Không điển hình,112,160,Không,Bình thường,138.0,Không,0.0,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+70,Nam,Không do tim,160,269,Không,Bình thường,112.0,Có,2.9,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+53,Nam,Không triệu chứng,142,226,Không,Phì đại thất trái,111.0,Có,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Có
+59,Nữ,Không triệu chứng,170,249,Không,Bình thường,143.0,Có,0.0,Bằng phẳng,0.0,Bình thường,Có bệnh tim,Không
+62,Nữ,Không triệu chứng,140,371,Không,Phì đại thất trái,157.0,Không,1.2,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+64,Nam,Không triệu chứng,145,212,Không,Phì đại thất trái,132.0,Không,2.0,Bằng phẳng,2.0,Khuyết tật cố định,Có bệnh tim,Không
+57,Nam,Không triệu chứng,152,274,Không,Bình thường,88.0,Có,1.2,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+52,Nam,Không triệu chứng,108,233,Có,Bình thường,147.0,Không,0.1,Dốc lên,3.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+56,Nam,Không triệu chứng,132,184,Không,Phì đại thất trái,105.0,Có,2.1,Bằng phẳng,1.0,Khuyết tật cố định,Có bệnh tim,Không
+43,Nam,Không do tim,130,315,Không,Bình thường,162.0,Không,1.9,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+53,Nam,Không do tim,130,246,Có,Phì đại thất trái,173.0,Không,0.0,Dốc lên,3.0,Bình thường,Không ghi nhận bệnh,Có
+48,Nam,Không triệu chứng,124,274,Không,Phì đại thất trái,166.0,Không,0.5,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+56,Nữ,Không triệu chứng,134,371,Không,Phì đại thất trái,150.0,Có,1.9,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+42,Nam,Điển hình,148,244,Không,Phì đại thất trái,178.0,Không,0.8,Dốc lên,2.0,Bình thường,Không ghi nhận bệnh,Không
+59,Nam,Điển hình,170,270,Không,Phì đại thất trái,145.0,Không,4.0,Dốc xuống,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+60,Nữ,Không triệu chứng,158,305,Không,Phì đại thất trái,161.0,Không,0.0,Dốc lên,0.0,Bình thường,Có bệnh tim,Không
+63,Nữ,Không điển hình,140,195,Không,Bình thường,179.0,Không,0.0,Dốc lên,2.0,Bình thường,Không ghi nhận bệnh,Không
+42,Nam,Không do tim,120,240,Có,Bình thường,194.0,Không,0.8,Dốc xuống,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+66,Nam,Không điển hình,160,246,Không,Bình thường,120.0,Có,0.0,Bằng phẳng,3.0,Khuyết tật cố định,Có bệnh tim,Không
+54,Nam,Không điển hình,170,283,Không,Phì đại thất trái,195.0,Không,0.0,Dốc lên,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+69,Nam,Không do tim,140,254,Không,Phì đại thất trái,146.0,Không,2.0,Bằng phẳng,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+50,Nam,Không do tim,129,196,Không,Bình thường,163.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+51,Nam,Không triệu chứng,140,298,Không,Bình thường,122.0,Có,4.0,Bằng phẳng,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+43,Nam,Không triệu chứng,132,247,Có,Phì đại thất trái,143.0,Có,0.1,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+62,Nữ,Không triệu chứng,138,294,Có,Bình thường,106.0,Không,1.9,Bằng phẳng,3.0,Bình thường,Có bệnh tim,Không
+68,Nữ,Không do tim,120,211,Không,Phì đại thất trái,115.0,Không,1.5,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+67,Nam,Không triệu chứng,100,299,Không,Phì đại thất trái,125.0,Có,0.9,Bằng phẳng,2.0,Bình thường,Có bệnh tim,Không
+69,Nam,Điển hình,160,234,Có,Phì đại thất trái,131.0,Không,0.1,Bằng phẳng,1.0,Bình thường,Không ghi nhận bệnh,Không
+45,Nữ,Không triệu chứng,138,236,Không,Phì đại thất trái,152.0,Có,0.2,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+50,Nữ,Không điển hình,120,244,Không,Bình thường,162.0,Không,1.1,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+59,Nam,Điển hình,160,273,Không,Phì đại thất trái,125.0,Không,0.0,Dốc lên,0.0,Bình thường,Có bệnh tim,Không
+50,Nữ,Không triệu chứng,110,254,Không,Phì đại thất trái,159.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+64,Nữ,Không triệu chứng,170,325,Không,Bình thường,154.0,Có,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+57,Nam,Không do tim,150,126,Có,Bình thường,173.0,Không,0.2,Dốc lên,1.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Có
+64,Nữ,Không do tim,140,313,Không,Bình thường,133.0,Không,0.2,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+43,Nam,Không triệu chứng,110,211,Không,Bình thường,161.0,Không,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+45,Nam,Không triệu chứng,142,309,Không,Phì đại thất trái,147.0,Có,0.0,Bằng phẳng,3.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+58,Nam,Không triệu chứng,128,259,Không,Phì đại thất trái,130.0,Có,3.0,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+50,Nam,Không triệu chứng,144,200,Không,Phì đại thất trái,126.0,Có,0.9,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+55,Nam,Không điển hình,130,262,Không,Bình thường,155.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+62,Nữ,Không triệu chứng,150,244,Không,Bình thường,154.0,Có,1.4,Bằng phẳng,0.0,Bình thường,Có bệnh tim,Không
+37,Nữ,Không do tim,120,215,Không,Bình thường,170.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+38,Nam,Điển hình,120,231,Không,Bình thường,182.0,Có,3.8,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+41,Nam,Không do tim,130,214,Không,Phì đại thất trái,168.0,Không,2.0,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+66,Nữ,Không triệu chứng,170,228,Có,Bình thường,165.0,Có,1.0,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+52,Nam,Không triệu chứng,112,230,Không,Bình thường,160.0,Không,0.0,Dốc lên,1.0,Bình thường,Có bệnh tim,Không
+56,Nam,Điển hình,120,193,Không,Phì đại thất trái,162.0,Không,1.9,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Có
+46,Nữ,Không điển hình,105,204,Không,Bình thường,172.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+46,Nữ,Không triệu chứng,138,243,Không,Phì đại thất trái,152.0,Có,0.0,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+64,Nữ,Không triệu chứng,130,303,Không,Bình thường,122.0,Không,2.0,Bằng phẳng,2.0,Bình thường,Không ghi nhận bệnh,Không
+59,Nam,Không triệu chứng,138,271,Không,Phì đại thất trái,182.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+41,Nữ,Không do tim,112,268,Không,Phì đại thất trái,172.0,Có,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+54,Nữ,Không do tim,108,267,Không,Phì đại thất trái,167.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+39,Nữ,Không do tim,94,199,Không,Bình thường,179.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+53,Nam,Không triệu chứng,123,282,Không,Bình thường,95.0,Có,2.0,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+63,Nữ,Không triệu chứng,108,269,Không,Bình thường,169.0,Có,1.8,Bằng phẳng,2.0,Bình thường,Có bệnh tim,Không
+34,Nữ,Không điển hình,118,210,Không,Bình thường,192.0,Không,0.7,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+47,Nam,Không triệu chứng,112,204,Không,Bình thường,143.0,Không,0.1,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+67,Nữ,Không do tim,152,277,Không,Bình thường,172.0,Không,0.0,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+54,Nam,Không triệu chứng,110,206,Không,Phì đại thất trái,108.0,Có,0.0,Bằng phẳng,1.0,Bình thường,Có bệnh tim,Không
+66,Nam,Không triệu chứng,112,212,Không,Phì đại thất trái,132.0,Có,0.1,Dốc lên,1.0,Bình thường,Có bệnh tim,Không
+52,Nữ,Không do tim,136,196,Không,Phì đại thất trái,169.0,Không,0.1,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+55,Nữ,Không triệu chứng,170,327,Không,Bất thường ST–T,117.0,Có,3.4,Bằng phẳng,0.0,Bình thường,Có bệnh tim,Không
+49,Nam,Không do tim,118,149,Không,Phì đại thất trái,126.0,Không,0.8,Dốc lên,3.0,Bình thường,Có bệnh tim,Không
+74,Nữ,Không điển hình,120,269,Không,Phì đại thất trái,121.0,Có,0.2,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+54,Nữ,Không do tim,160,201,Không,Bình thường,163.0,Không,0.0,Dốc lên,1.0,Bình thường,Không ghi nhận bệnh,Không
+54,Nam,Không triệu chứng,122,286,Không,Phì đại thất trái,116.0,Có,3.2,Bằng phẳng,2.0,Bình thường,Có bệnh tim,Không
+56,Nam,Không triệu chứng,130,283,Có,Phì đại thất trái,103.0,Có,1.6,Dốc xuống,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+46,Nam,Không triệu chứng,120,249,Không,Phì đại thất trái,144.0,Không,0.8,Dốc lên,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+49,Nữ,Không điển hình,134,271,Không,Bình thường,162.0,Không,0.0,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+42,Nam,Không điển hình,120,295,Không,Bình thường,162.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+41,Nam,Không điển hình,110,235,Không,Bình thường,153.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+41,Nữ,Không điển hình,126,306,Không,Bình thường,163.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+49,Nữ,Không triệu chứng,130,269,Không,Bình thường,163.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+61,Nam,Điển hình,134,234,Không,Bình thường,145.0,Không,2.6,Bằng phẳng,2.0,Bình thường,Có bệnh tim,Không
+60,Nữ,Không do tim,120,178,Có,Bình thường,96.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+67,Nam,Không triệu chứng,120,237,Không,Bình thường,84.75,Không,1.0,Bằng phẳng,0.0,Bình thường,Có bệnh tim,Không
+58,Nam,Không triệu chứng,100,234,Không,Bình thường,156.0,Không,0.1,Dốc lên,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+47,Nam,Không triệu chứng,110,275,Không,Phì đại thất trái,118.0,Có,1.0,Bằng phẳng,1.0,Bình thường,Có bệnh tim,Không
+52,Nam,Không triệu chứng,125,212,Không,Bình thường,168.0,Không,1.0,Dốc lên,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+62,Nam,Không điển hình,128,208,Có,Phì đại thất trái,140.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+57,Nam,Không triệu chứng,110,201,Không,Bình thường,126.0,Có,1.5,Bằng phẳng,0.0,Khuyết tật cố định,Không ghi nhận bệnh,Có
+58,Nam,Không triệu chứng,146,218,Không,Bình thường,105.0,Không,2.0,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+64,Nam,Không triệu chứng,128,263,Không,Bình thường,105.0,Có,0.2,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+51,Nữ,Không do tim,120,295,Không,Phì đại thất trái,157.0,Không,0.6,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+43,Nam,Không triệu chứng,115,303,Không,Bình thường,181.0,Không,1.2,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Có
+42,Nữ,Không do tim,120,209,Không,Bình thường,173.0,Không,0.0,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+67,Nữ,Không triệu chứng,106,223,Không,Bình thường,142.0,Không,0.3,Dốc lên,2.0,Bình thường,Không ghi nhận bệnh,Không
+76,Nữ,Không do tim,140,197,Không,Bất thường ST–T,116.0,Không,1.1,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+70,Nam,Không điển hình,156,245,Không,Phì đại thất trái,143.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+57,Nam,Không điển hình,124,261,Không,Bình thường,141.0,Không,0.3,Dốc lên,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+44,Nữ,Không do tim,118,242,Không,Bình thường,149.0,Không,0.3,Bằng phẳng,1.0,Bình thường,Không ghi nhận bệnh,Không
+58,Nữ,Không điển hình,136,319,Có,Phì đại thất trái,152.0,Không,0.0,Dốc lên,2.0,Bình thường,Có bệnh tim,Không
+60,Nữ,Điển hình,150,240,Không,Bình thường,171.0,Không,0.9,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+44,Nam,Không do tim,120,226,Không,Bình thường,169.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+61,Nam,Không triệu chứng,138,166,Không,Phì đại thất trái,125.0,Có,3.6,Bằng phẳng,1.0,Bình thường,Có bệnh tim,Không
+42,Nam,Không triệu chứng,136,315,Không,Bình thường,125.0,Có,1.8,Bằng phẳng,0.0,Khuyết tật cố định,Có bệnh tim,Không
+52,Nam,Không triệu chứng,128,204,Có,Bình thường,156.0,Có,1.0,Bằng phẳng,0.0,Bình thường,Có bệnh tim,Không
+59,Nam,Không do tim,126,218,Có,Bình thường,134.0,Không,2.2,Bằng phẳng,1.0,Khuyết tật cố định,Có bệnh tim,Không
+40,Nam,Không triệu chứng,152,223,Không,Bình thường,181.0,Không,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+42,Nam,Không do tim,130,180,Không,Bình thường,150.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+61,Nam,Không triệu chứng,140,207,Không,Phì đại thất trái,138.0,Có,1.9,Dốc lên,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+66,Nam,Không triệu chứng,160,228,Không,Phì đại thất trái,138.0,Không,2.3,Dốc lên,0.0,Khuyết tật cố định,Không ghi nhận bệnh,Không
+46,Nam,Không triệu chứng,140,311,Không,Bình thường,120.0,Có,1.8,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+71,Nữ,Không triệu chứng,112,149,Không,Bình thường,125.0,Không,1.6,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+59,Nam,Điển hình,134,204,Không,Bình thường,162.0,Không,0.8,Dốc lên,2.0,Bình thường,Có bệnh tim,Không
+64,Nam,Điển hình,170,227,Không,Phì đại thất trái,155.0,Không,0.6,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+66,Nữ,Không do tim,146,278,Không,Phì đại thất trái,152.0,Không,0.0,Bằng phẳng,1.0,Bình thường,Không ghi nhận bệnh,Không
+39,Nữ,Không do tim,138,220,Không,Bình thường,152.0,Không,0.0,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+57,Nam,Không điển hình,154,232,Không,Phì đại thất trái,164.0,Không,0.0,Dốc lên,1.0,Bình thường,Có bệnh tim,Không
+58,Nữ,Không triệu chứng,130,197,Không,Bình thường,131.0,Không,0.6,Bằng phẳng,0.0,Bình thường,Không ghi nhận bệnh,Không
+57,Nam,Không triệu chứng,110,335,Không,Bình thường,143.0,Có,3.0,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+47,Nam,Không do tim,130,253,Không,Bình thường,179.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+55,Nữ,Không triệu chứng,128,205,Không,Bất thường ST–T,130.0,Có,2.0,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+35,Nam,Không điển hình,122,192,Không,Bình thường,174.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+61,Nam,Không triệu chứng,148,203,Không,Bình thường,161.0,Không,0.0,Dốc lên,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+58,Nam,Không triệu chứng,114,318,Không,Bất thường ST–T,140.0,Không,4.0,Dốc xuống,3.0,Khuyết tật cố định,Có bệnh tim,Có
+58,Nữ,Không triệu chứng,170,225,Có,Phì đại thất trái,146.0,Có,2.8,Bằng phẳng,2.0,Khuyết tật cố định,Có bệnh tim,Không
+58,Nam,Không điển hình,125,220,Không,Bình thường,144.0,Không,0.4,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Không
+56,Nam,Không điển hình,130,221,Không,Phì đại thất trái,163.0,Không,0.0,Dốc lên,0.0,Khuyết tật có thể hồi phục,Không ghi nhận bệnh,Có
+56,Nam,Không điển hình,120,240,Không,Bình thường,169.0,Không,0.0,Dốc xuống,0.0,Bình thường,Không ghi nhận bệnh,Không
+67,Nam,Không do tim,152,212,Không,Phì đại thất trái,150.0,Không,0.8,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+55,Nữ,Không điển hình,132,342,Không,Bình thường,166.0,Không,1.2,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Có
+44,Nam,Không triệu chứng,120,169,Không,Bình thường,144.0,Có,2.8,Dốc xuống,0.0,Khuyết tật cố định,Có bệnh tim,Không
+63,Nam,Không triệu chứng,140,187,Không,Phì đại thất trái,144.0,Có,4.0,Dốc lên,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+63,Nữ,Không triệu chứng,124,197,Không,Bình thường,136.0,Có,0.0,Bằng phẳng,0.0,Bình thường,Có bệnh tim,Không
+41,Nam,Không điển hình,120,157,Không,Bình thường,182.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
+59,Nam,Không triệu chứng,164,176,Có,Phì đại thất trái,90.0,Không,1.0,Bằng phẳng,2.0,Khuyết tật cố định,Có bệnh tim,Không
+57,Nữ,Không triệu chứng,140,241,Không,Bình thường,123.0,Có,0.2,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+45,Nam,Điển hình,110,264,Không,Bình thường,132.0,Không,1.2,Bằng phẳng,0.0,Khuyết tật có thể hồi phục,Có bệnh tim,Không
+68,Nam,Không triệu chứng,144,193,Có,Bình thường,141.0,Không,3.4,Bằng phẳng,2.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+57,Nam,Không triệu chứng,130,131,Không,Bình thường,115.0,Có,1.2,Bằng phẳng,1.0,Khuyết tật có thể hồi phục,Có bệnh tim,Có
+57,Nữ,Không điển hình,130,236,Không,Phì đại thất trái,174.0,Không,0.0,Bằng phẳng,1.0,Bình thường,Có bệnh tim,Không
+38,Nam,Không do tim,138,175,Không,Bình thường,173.0,Không,0.0,Dốc lên,0.0,Bình thường,Không ghi nhận bệnh,Không
